@@ -1,0 +1,61 @@
+NOTICE — 2.5D Character Rig Assets
+==================================
+
+Source Artwork & Upstream License
+---------------------------------
+The base character illustrations used to build the 2.5D layered rigs in this
+directory (`qianwen`, `gemini`, `deepseek`, `grok`, `claude`, `glm`, `gpt`)
+are derived from:
+
+  - Repository : https://github.com/lmy414/ai-chan-sheets
+  - License    : Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+                 International (CC BY-NC-SA 4.0)
+  - License URL: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Original Character Designs
+--------------------------
+The characters themselves were designed by other artists, who hold the rights
+to them:
+
+  - All seven: ZipZipPipe (https://space.bilibili.com/4168597), from the series
+    "AI娘化" (https://www.pixiv.net/artworks/148186519). Terms: credit the
+    artist, no commercial use.
+  - `deepseek` is ZipZipPipe's version of the whale girl by 上善无形
+    (https://space.bilibili.com/4456176), CC BY-NC-SA 4.0.
+
+The license of the repository above covers the character sheets made by its
+author (the `设定图/` folder, which the rigs here were made from), not the
+original illustrations (`参考原图/`).
+
+The names, personalities and voices used in XingYu are its own and do not
+come from these artists.
+
+Summary of Modifications Made for XingYu (星語)
+-----------------------------------------------
+1. Separated flat character illustrations into 17–22 transparent RGBA PNG
+   layers (hair, ears, face, sclera/iris/eyelash, mouth, body, sleeves, and
+   accessories) using the See-through layer-decomposition model plus manual
+   alpha/artifact cleanup and sleeve-occlusion fixes.
+2. Cropped and scaled layers to watch-ready resolution (about 1024 px canvas)
+   for real-time 60 FPS WebGL and Wear OS `Canvas.drawBitmapMesh` rendering.
+3. `gpt`: repaired the layers from the original drawing (horns, skirt, hip
+   ornaments, eyes) and drew the wing tips that lie outside the source image.
+4. Authored per-character `rig.json` anchor, framing, `eye_tilt_deg`, and
+   spring-physics configuration files.
+
+Terms
+-----
+These modified rig assets remain licensed under CC BY-NC-SA 4.0:
+  - Attribution (BY): Credit the upstream `lmy414/ai-chan-sheets` project and
+    the original artists (ZipZipPipe; 上善无形 for `deepseek`), and indicate
+    that modifications were made.
+  - NonCommercial (NC): Do not use these character assets for commercial
+    purposes.
+  - ShareAlike (SA): Distribute derivative works of these character assets
+    under the same CC BY-NC-SA 4.0 license.
+
+Fan Works and Trademarks
+------------------------
+The characters are fan works. They are not affiliated with or endorsed by
+OpenAI, Google, Anthropic, DeepSeek, xAI, Alibaba, Zhipu or any other company.
+The logos on the characters belong to those companies.
